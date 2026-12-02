@@ -1,5 +1,7 @@
 # DSBoard
 
+[Открыть DSBoard на dronestan.ru/board](https://dronestan.ru/board/)
+
 Моя веб-доска для занятий вдвоём или небольшой группой. dronestan.ru/board
 
 ## Что уже есть
